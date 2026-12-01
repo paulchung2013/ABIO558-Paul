@@ -1,0 +1,13 @@
+Olfactory bulb,,Count 1,Count 2,Count 3,,Basal Lamina (OE),,Count 1,Count 2,Count 3,Count 4,Count 5,,Basal Lamina (VNO),,Count 1,Count 2,Count 3,,Axonal Fiber (VNO),,Count 1,Count 2,Count 3,Count 4,Count 5,Count 6
+WT1,# of OECs,231,215,357,,WT1,# of OECs,171,171,71,,,,WT1,# of OECs,11,44,45,,WT1,# of OECs,78,100,44,58,74,56
+,Length,780,702,1024,,,Length,2189,1454,1112,,,,,Length,1308,1446,1601,,,Length,313,376,524,651,761,257
+WT2,# of OECs,255,391,204,,WT2,# of OECs,189,85,32,76,61,,WT2,# of OECs,78,30,64,,WT2,# of OECs,58,70,62,52,58,55
+,Length,652,1021,893,,,Length,1576,2013,420,1068,772,,,Length,1277,1398,1244,,,Length,931,728,334,346,324,236
+WT3,# of OECs,205,417,428,,WT3,# of OECs,179,143,56,82,38,,WT3,# of OECs,26,96,61,,WT3,# of OECs,50,16,21,41,,
+,Length,649,1061,1028,,,Length,2036,1547,512,1203,778,,,Length,1054,1504,1664,,,Length,411,216,213,305,,
+KO1,# of OECs,44,69,7,,KO1,# of OECs,3,11,0,0,,,KO1,# of OECs,0,0,8,,KO1,# of OECs,19,13,10,,,
+,Length,769,729,927,,,Length,1947,1542,516,1170,,,,Length,1894,1573,1090,,,Length,564,230,268,,,
+KO2,# of OECs,81,77,79,,KO2,# of OECs,8,0,0,0,,,KO2,# of OECs,5,7,0,,KO2,# of OECs,24,20,40,23,,
+,Length,675,600,952,,,Length,2125,1155,906,703,,,,Length,1139,1169,666,,,Length,566,639,482,426,,
+KO3,# of OECs,67,67,2,,KO3,# of OECs,5,3,0,,,,KO3,# of OECs,10,0,6,,KO3,# of OECs,11,11,12,16,10,
+,Length,815,711,933,,,Length,1749,1282,1178,,,,,Length,1301,1357,964,,,Length,250,153,174,658,419,
